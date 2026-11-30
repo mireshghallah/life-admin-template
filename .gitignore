@@ -1,0 +1,11 @@
+# scratch and build output
+tmp/
+__pycache__/
+*.pyc
+.DS_Store
+
+# secrets never live in the repo
+.env
+*.token
+credentials/
+secrets/
